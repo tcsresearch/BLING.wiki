@@ -5,7 +5,7 @@
 <li> ColorBox (enhanced replacement of EchoBox) </li>
 <li> DisplayLine </li>
 <li> EchoBox (To be replaced with ColorBox) </li>
-<li> FLIPTOOL - Find Largest Installed Packages (FLIP) Tool </li>
+<li> FLIPTool - Find Largest Installed Packages (FLIP) Tool </li>
 <li> KTool </li>
 <li> Cecho - Colorized echo enhancement </li>
 <li> Today - Shows today's date is a customizable format </li>
