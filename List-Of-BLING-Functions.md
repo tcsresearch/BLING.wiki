@@ -16,9 +16,9 @@
 </ul>
 
 <hr>
-<h4> Functions Under Development <h4>
+<h4> Functions Under Development </h4>
 <ul>
-<li> AdvancedLoader - Checks to confirm a function is present before sourcing (loading) it into BLING. </li>
+<li> AdvancedLoader - Checks to confirm a function is present before sourcing it into BLING. </li>
 <li> IfFileExists - Determines if a file exists or not. </li>
 <li> IfFolderExists - Determines if a folder exists or not. </li>
 </ul>
