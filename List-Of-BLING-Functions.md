@@ -8,7 +8,7 @@
 <li> FLIPTOOL - Find Largest Installed Packages (FLIP) Tool </li>
 <li> KTool </li>
 <li> Cecho - Colorized echo enhancement </li>
-<li> Today - Shows today's date is a customizable format for scripts such as TarMonster, Rsync, etc. </li>
+<li> Today - Shows today's date is a customizable format </li>
 <li> Usage - Shows how to use a function </li>
 <li> die - exit a script gracefully </li>
 <li> duls - du + ls combined </li>
