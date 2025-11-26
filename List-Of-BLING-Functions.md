@@ -3,14 +3,13 @@
 <ul>
 <li> KConfigTool - Utility for getting and saving Linux kernel config </li>
 <li> KMirrorTool - Creates a mirror of Fedora Kernel repos </li>
-<li> KTool </li>
 </ul>
 
 <h4> Display Functions </h4>
 <ul>
 <li> DisplayLine - Outputs a separator line </li>
-<li> ColorBox (enhanced replacement of EchoBox) </li>
-<li> EchoBox (To be replaced with ColorBox) </li>
+<li> ColorBox - Enhanced replacement of EchoBox </li>
+<li> EchoBox  - To be replaced with ColorBox </li>
 <li> NewEchoBox - Possible successor to EchoBox </li>
 <li> SimpleBanner - Displays a simple banner </li>
 <li> Cecho - Colorized echo enhancement </li>
@@ -24,7 +23,7 @@
 
 <h4> Misc Functions </h4>
 <ul>
-<li> CheckRoot </li>
+<li> CheckRoot - Checks if current user has root privileges </li>
 <li> CommandExists - Checks if a command exists </li>
 <li> FLIPTool - Find Largest Installed Packages (FLIP) Tool </li>
 <li> ListRepos - List Repos </li>
