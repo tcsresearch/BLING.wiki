@@ -1,24 +1,42 @@
-<h4> Functions That Are Testable </h4> 
+<h3> Functions That Are Testable </h3> 
+<h4> Kernel Related Functions </h4>
+<ul>
+<li> KConfigTool - Utility for getting and saving Linux kernel config </li>
+<li> KMirrorTool - Creates a mirror of Fedora Kernel repos </li>
+<li> KTool </li>
+</ul>
+
+<h4> Display Functions </h4>
+<ul>
+<li> DisplayLine - Outputs a separator line </li>
+<li> ColorBox (enhanced replacement of EchoBox) </li>
+<li> EchoBox (To be replaced with ColorBox) </li>
+<li> NewEchoBox - Possible successor to EchoBox </li>
+<li> SimpleBanner - Displays a simple banner </li>
+<li> Cecho - Colorized echo enhancement </li>
+<li> CenterEcho - Centered echo enhancement </li>
+<li> ColorBanner - Displays a colored banner </li>
+<li> Today - Shows today's date is a customizable format </li>
+<li> Pause - Adds a pause before proceeding (inspired by pause command in DOS) </li>
+<li> Usage - Shows how to use a function </li>
+<li> duls - du + ls combined </li>
+</ul>
+
+<h4> Misc Functions </h4>
 <ul>
 <li> CheckRoot </li>
-<li> ColorBanner </li>
-<li> ColorBox (enhanced replacement of EchoBox) </li>
-<li> DisplayLine </li>
-<li> EchoBox (To be replaced with ColorBox) </li>
+<li> CommandExists - Checks if a command exists </li>
 <li> FLIPTool - Find Largest Installed Packages (FLIP) Tool </li>
-<li> KTool </li>
-<li> Cecho - Colorized echo enhancement </li>
-<li> Today - Shows today's date is a customizable format </li>
-<li> Usage - Shows how to use a function </li>
+<li> ListRepos - List Repos </li>
 <li> die - exit a script gracefully </li>
-<li> duls - du + ls combined </li>
-<li> KMirrorTool - Creates a mirror of Fedora Kernel repos </li>
 </ul>
 
 <hr>
-<h4> Functions Under Development </h4>
+<h3> Functions Under Development </h3>
 <ul>
 <li> AdvancedLoader - Checks to confirm a function is present before sourcing it into BLING. </li>
 <li> IfFileExists - Determines if a file exists or not. </li>
 <li> IfFolderExists - Determines if a folder exists or not. </li>
+<li> Detect-Chipsets - Detects and displays installed chipsets. </li>
+<li> DisableSecureBoot - Disables secure boot. </li>
 </ul>
