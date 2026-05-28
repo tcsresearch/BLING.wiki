@@ -54,6 +54,13 @@
 <li> path - Show path in readable format </li>
 <li> Detect-Chipsets - Uses inxi to display chipsets. </li>
 <li> SimonSed - A wrapper with many functions to simplify usage of sed. </li>
+</ul>
 
-
+<h4> Development Functions </h4>
+<ul>
+<li> BLINGDev_PreLoader - Assist with loading *.conf files under config/, and also *.bfunc files under functions/ </li>
+<li> BLINGDev_CheckCmdLines - Various Misc functions for parsing CmdLine arguments such as $1, etc. </li> 
+<li> BLINGDev_GenerateCase - Generate a BASH case statement that you can then integrate into another script or use directly </li>
+<li> BLINGDev_Rummage - (RUnMainGEnerator) Generates a RunMain.sh script from files in a folder for use with BLINGDev-GenerateCase. </li>
+<li> BLINGDev_SanityChecker - Checks if a file or folder exists and displays colorized status. </li>
 </ul>
