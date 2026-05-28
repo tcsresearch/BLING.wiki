@@ -32,20 +32,19 @@
 </ul>
 
 <hr>
-<h3> Functions Under Development </h3>
+<h3> Functions Under Development (For Developers) </h3>
 <ul>
 <li> AdvancedLoader - Checks to confirm a function is present before sourcing it into BLING. </li>
 <li> IfFileExists - Determines if a file exists or not. </li>
 <li> IfFolderExists - Determines if a folder exists or not. </li>
-<li> Detect-Chipsets - Detects and displays installed chipsets. </li>
-<li> DisableSecureBoot - Disables secure boot. </li>
 <li> SourceExcludesFile - Sources an excludes file and saves contents to an excludes variable. </li>
-<li> SudoWrapper - Wrapper to run command under sudo if not root. </li>
 <li> FuncUtil - Utility with helpful function utilities. </li>
-<li> CronTool - Cron utility </li>
-<li>  BLINGDev_SanityChecker - Sanity checker for BLING </li>
 <li> ExportHacks - Sets and unsets BASH export hacks </li>
-<li> SanityChecker_Cecho - Checks is Cecho is installed and enables/disables echo alias </li>
+<li> SanityChecker_Cecho - Checks if Cecho is installed and enables/disables echo alias </li>
+</ul>
+
+<h3> Functions Under Development (Utilities) </h3>
+<ul>
 <li> SystemFunctions - Displays various system info </li>
 <li> mkcd - Make a directory & enter it </li>
 <li> extract - Universal extractor </li>
@@ -54,6 +53,11 @@
 <li> path - Show path in readable format </li>
 <li> Detect-Chipsets - Uses inxi to display chipsets. </li>
 <li> SimonSed - A wrapper with many functions to simplify usage of sed. </li>
+<li> SudoWrapper - Wrapper to run command under sudo if not root. </li>
+<li> CronTool - Cron utility </li>
+<li> Detect-Chipsets - Detects and displays installed chipsets. </li>
+<li> DisableSecureBoot - Disables secure boot. </li>
+
 </ul>
 
 <hr>
