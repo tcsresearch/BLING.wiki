@@ -56,7 +56,8 @@
 <li> SimonSed - A wrapper with many functions to simplify usage of sed. </li>
 </ul>
 
-<h4> Development Functions </h4>
+<hr>
+<h3> Development Functions </h3>
 <ul>
 <li> BLINGDev_PreLoader - Assist with loading *.conf files under config/, and also *.bfunc files under functions/ </li>
 <li> BLINGDev_CheckCmdLines - Various Misc functions for parsing CmdLine arguments such as $1, etc. </li> 
