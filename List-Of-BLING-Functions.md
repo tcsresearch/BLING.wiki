@@ -45,5 +45,15 @@
 <li> CronTool - Cron utility </li>
 <li>  BLINGDev_SanityChecker - Sanity checker for BLING </li>
 <li> ExportHacks - Sets and unsets BASH export hacks </li>
+<li> SanityChecker_Cecho - Checks is Cecho is installed and enables/disables echo alias </li>
+<li> SystemFunctions - Displays various system info </li>
+<li> mkcd - Make a directory & enter it </li>
+<li> extract - Universal extractor </li>
+<li> hgrep - search history </li>
+<li> dirsize - shows size of a directory </li>
+<li> path - Show path in readable format </li>
+<li> Detect-Chipsets - Uses inxi to display chipsets. </li>
+<li> SimonSed - A wrapper with many functions to simplify usage of sed. </li>
+
 
 </ul>
