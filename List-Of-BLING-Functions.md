@@ -15,6 +15,7 @@
 <li> Cecho - Colorized echo enhancement </li>
 <li> CenterEcho - Centered echo enhancement </li>
 <li> ColorBanner - Displays a colored banner </li>
+<li> SimpleBanner - Displays a simple banner </li>
 <li> Today - Shows today's date is a customizable format </li>
 <li> Pause - Adds a pause before proceeding (inspired by pause command in DOS) </li>
 <li> Usage - Shows how to use a function </li>
@@ -38,4 +39,11 @@
 <li> IfFolderExists - Determines if a folder exists or not. </li>
 <li> Detect-Chipsets - Detects and displays installed chipsets. </li>
 <li> DisableSecureBoot - Disables secure boot. </li>
+<li> SourceExcludesFile - Sources an excludes file and saves contents to an excludes variable. </li>
+<li> SudoWrapper - Wrapper to run command under sudo if not root. </li>
+<li> FuncUtil - Utility with helpful function utilities. </li>
+<li> CronTool - Cron utility </li>
+<li>  BLINGDev_SanityChecker - Sanity checker for BLING </li>
+<li> ExportHacks - Sets and unsets BASH export hacks </li>
+
 </ul>
