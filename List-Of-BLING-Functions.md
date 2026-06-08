@@ -20,6 +20,7 @@
 <li> Pause - Adds a pause before proceeding (inspired by pause command in DOS) </li>
 <li> Usage - Shows how to use a function </li>
 <li> duls - du + ls combined </li>
+<li> gits - Add custom gitls command for colorized file listing </li>
 </ul>
 
 <h4> Misc Functions </h4>
